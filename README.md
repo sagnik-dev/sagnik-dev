@@ -12,9 +12,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge-SYSTEM-ONLINE-22c55e?style=for-the-badge&labelColor=020617" alt="System online" />
-<img src="https://img.shields.io/badge-STATUS-BUILDING-14b8a6?style=for-the-badge&labelColor=020617" alt="Building" />
-<img src="https://img.shields.io/badge-MODE-LEARN%20%2F%20BUILD%20%2F%20SHIP-38bdf8?style=for-the-badge&labelColor=020617" alt="Learn build ship" />
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-22c55e?style=for-the-badge&labelColor=020617" alt="System online" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING-14b8a6?style=for-the-badge&labelColor=020617" alt="Building" />
+<img src="https://img.shields.io/badge/MODE-LEARN%20%2F%20BUILD%20%2F%20SHIP-38bdf8?style=for-the-badge&labelColor=020617" alt="Learn build ship" />
+<img src="https://komarev.com/ghpvc/?username=sagnik-dev&label=PROFILE+VIEWS&color=14b8a6&style=for-the-badge" alt="GitHub profile views counter" />
 
 </div>
 
