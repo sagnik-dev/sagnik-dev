@@ -6,17 +6,24 @@
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-22c55e?style=for-the-badge&labelColor=020617" alt="System online" />
 <img src="https://img.shields.io/badge/STATUS-BUILDING-14b8a6?style=for-the-badge&labelColor=020617" alt="Building" />
 <img src="https://img.shields.io/badge/MODE-LEARN%20%2F%20BUILD%20%2F%20SHIP-38bdf8?style=for-the-badge&labelColor=020617" alt="Learn build ship" />
-<img src="https://komarev.com/ghpvc/?username=sagnik-dev&label=PROFILE+VIEWS&color=14b8a6&style=for-the-badge" alt="GitHub profile views counter" /></div>About Me
-I'm Sagnik Biswas, a Computer Science and Engineering student
-specializing in Artificial Intelligence and Machine Learning.
-
-My technical interests include Machine Learning, Deep Learning,
-Computer Vision, Python, C++, model evaluation, and Generative AI.
-
-I build practical AI systems, experiment with machine learning
-architectures, and explore efficient approaches to solving
-real-world problems.
-<h2 align="center">⚡ Technologies & Tools</h2><div align="center"><table>
+<img src="https://komarev.com/ghpvc/?username=sagnik-dev&label=PROFILE+VIEWS&color=14b8a6&style=for-the-badge" alt="GitHub profile views counter" /></div><h2 align="center">👨‍💻 About Me</h2><div align="center"><table>
+  <tr>
+    <td align="center" width="150"><strong>👋 Introduction</strong></td>
+    <td align="left">I'm Sagnik Biswas, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>🧠 Focus Areas</strong></td>
+    <td align="left">Machine Learning · Deep Learning · Computer Vision · Generative AI · Model Evaluation</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>💻 Languages</strong></td>
+    <td align="left">Python · C++</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>🚀 What I Do</strong></td>
+    <td align="left">Build practical AI systems, experiment with machine learning architectures, and explore efficient solutions to real-world problems.</td>
+  </tr>
+</table></div><h2 align="center">⚡ Technologies & Tools</h2><div align="center"><table>
   <tr>
     <td align="center" width="190">
       <strong>Languages</strong><br/>
