@@ -97,7 +97,7 @@
 <div align="center">
 
 <a href="https://github.com/sagnik-dev"><img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/sagnik-biswas/"><img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sagni--biswas/"><img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
 <a href="https://www.kaggle.com/sagnikbiswas1"><img src="https://img.shields.io/badge/Kaggle-020617?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" /></a>
 <a href="https://sagnik.engineer"><img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=googlechrome&logoColor=4ade80" alt="Portfolio" /></a>
 
